@@ -1,58 +1,37 @@
-# Exercícios de Arrays e Matrizes em Java
+# Exercícios de Estruturas de Repetição em Java
 
-Projeto contendo 50 exercícios práticos em Java focados na manipulação de vetores (arrays unidimensionais) e matrizes (arrays bidimensionais).
+Projeto com exercícios práticos para fixação e aplicação de laços de repetição em Java (`for`, `while` e `do-while`).
 
-## 📁 Estrutura do Projeto
+---
 
-Os arquivos estão organizados no pacote `exercicios.arrays`:
+## 📋 Lista de Exercícios
 
-```text
-src/
-└── exercicios/
-    └── arrays/
-        ├── _1GuardandoNomes.java ... _30SistemaSimplesEstoque.java (Vetores)
-        └── _31CriarMatriz2x3.java ... _50EstoquePorLoja.java (Matrizes)
-```
+1. **Exercicio01**: Contagem de 1 até 10 (`for`)
+2. **Exercicio02**: Contagem regressiva de 10 até 0 (`for`)
+3. **Exercicio03**: Tabuada de um número (`for`)
+4. **Exercicio04**: Soma dos números de 1 até 100 (`for`)
+5. **Exercicio05**: Filtragem e exibição de números pares de 1 até 50 (`for`)
+6. **Exercicio06**: Filtragem e exibição de números ímpares de 1 até 50 (`for`)
+7. **Exercicio07**: Contador e faturamento total de vendas (`for`)
+8. **Exercicio08**: Simulação de caixa registradora / carrinho de compras (`while`)
+9. **Exercicio09**: Simulação de tentativas de login (`while`)
+10. **Exercicio10**: Menu interativo de usuário (`do-while`)
+11. **DesafioExtra**: Resolução comparativa de 3 exercícios usando tipos diferentes de laço (`for` vs `while` e `while` vs `do-while`)
 
-### 📋 Conteúdo Abordado
-
-- **Exercícios 1 a 30 (Vetores / Arrays 1D):**
-  - Entrada e saída com `Scanner`.
-  - Cálculos de soma, média aritmética, maior e menor valor.
-  - Contagem de números pares, ímpares, positivos, negativos e zeros.
-  - Busca de elementos por valor ou nome e identificação de índices.
-  - Inversão de ordem e troca de posições em vetores.
-  - Operações entre arrays (soma, comparação elemento a elemento).
-  - Filtragem e manipulação de Strings.
-  - Sistemas simples com menus de busca e controle de estoque.
-
-- **Exercícios 31 a 50 (Matrizes / Arrays 2D):**
-  - Criação, preenchimento e exibição formatada de matrizes.
-  - Soma de todos os elementos, identificação de maior e menor valor.
-  - Soma individual por linhas e por colunas.
-  - Médias por linha (boletim escolar).
-  - Identificação e soma dos elementos da diagonal principal e secundária.
-  - Transposição de matrizes e multiplicação por escalar.
-  - Troca de linhas e colunas.
-  - Relatórios de vendas e controle de estoque por loja.
+---
 
 ## 🚀 Como Executar
 
-### Pré-requisitos
-- **Java JDK** (versão 8 ou superior) instalado e configurado no sistema.
+### No IntelliJ IDEA
+1. Abra qualquer arquivo `.java` dentro da pasta `src/`.
+2. Clique no botão verde de **Play (▶)** ao lado da declaração da classe ou do método `main`.
 
-### Executando pelo Terminal
-
-1. **Compilar todos os exercícios:**
+### Via Terminal
+1. Compile os arquivos:
    ```bash
-   javac -d bin src/exercicios/arrays/*.java
+   javac -d out src/*.java
    ```
-
-2. **Executar um exercício específico:**
-   Substitua o nome da classe pelo exercício desejado (por exemplo, `_1GuardandoNomes` ou `_38BoletimComNomes`):
+2. Execute o exercício desejado (exemplo com o Exercício 1):
    ```bash
-   java -cp bin exercicios.arrays._1GuardandoNomes
+   java -cp out Exercicio01
    ```
-
-### Executando pela IDE (IntelliJ IDEA / Eclipse / VS Code)
-Basta abrir a pasta do projeto na sua IDE e executar o método `main` de qualquer um dos arquivos `.java` desejados.
